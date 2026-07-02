@@ -1,0 +1,14 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "P-l_VQmOJBea4WTTvJhw9"
+uri = "file://exports/DEPLOYMENT_GUIDE.md"
+type = "text"
+title = "Deployment Guide (start here)"
+
+[[outputs]]
+id = "bDJzJaB2nUT-sgIljPztF"
+uri = "file://exports/brainpower-portal-code.tar.gz"
+type = "unspecified"
+title = "Source Code (full project)"

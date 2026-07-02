@@ -1,0 +1,10 @@
+{
+  "name": "brainpower-investor-portal-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --filter @workspace/portal run dev",
+    "build": "pnpm --filter @workspace/portal run build",
+    "start": "pnpm --filter @workspace/portal run start",
+    "db:push": "pnpm --filter @workspace/portal run db:push"
+  }
+}
